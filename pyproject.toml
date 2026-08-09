@@ -55,7 +55,7 @@ docs = [
   "mkdocs-exclude >=1.0.2, <1.1.0",
   "mkdocs-git-committers-plugin-2 >=2.2.3, <2.6.0",
   "lxml >=5.1.0, <6.1.0",
-  "pymdown-extensions >=10.7, <10.17",
+  "pymdown-extensions>=10.7,<11.1",
   "markdown-katex>=202406.1035",
 ]
 test = [
